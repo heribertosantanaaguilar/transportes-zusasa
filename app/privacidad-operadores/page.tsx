@@ -13,7 +13,7 @@ export default function PrivacidadOperadores() {
       <section className="privacyContent">
         <article>
           <h2>Quién recibe tus datos</h2>
-          <p>Transportes ZUSASA es responsable del tratamiento. Puedes escribirnos a <a href="mailto:transportes.zusasa@gmail.com">transportes.zusasa@gmail.com</a> o dirigir tu solicitud a Calle Algodón 67, interior 3, Tapeixtles, C.P. 28239, Manzanillo, Colima, México.</p>
+          <p>Transportes ZUSASA es responsable del tratamiento. Puedes escribirnos a <a href="mailto:contacto@transporteszusasa.com">contacto@transporteszusasa.com</a> o dirigir tu solicitud a Calle Algodón 67, interior 3, Tapeixtles, C.P. 28239, Manzanillo, Colima, México.</p>
         </article>
         <article>
           <h2>Qué recibimos y para qué</h2>
@@ -30,7 +30,7 @@ export default function PrivacidadOperadores() {
         </article>
         <article>
           <h2>Cómo consultar, corregir o eliminar tus datos</h2>
-          <p>Escribe a <a href="mailto:transportes.zusasa@gmail.com">transportes.zusasa@gmail.com</a> con el asunto «Privacidad de operadores». Incluye tu nombre, un medio de respuesta y el reporte o folio si lo conoces. Indica si solicitas acceso, rectificación, cancelación, oposición, revocación del consentimiento o limitación del uso o divulgación. También puedes solicitar que se retire un reporte del portal o que se eliminen tus datos de la app.</p>
+          <p>Escribe a <a href="mailto:contacto@transporteszusasa.com">contacto@transporteszusasa.com</a> con el asunto «Privacidad de operadores». Incluye tu nombre, un medio de respuesta y el reporte o folio si lo conoces. Indica si solicitas acceso, rectificación, cancelación, oposición, revocación del consentimiento o limitación del uso o divulgación. También puedes solicitar que se retire un reporte del portal o que se eliminen tus datos de la app.</p>
           <p>Te indicaremos cómo acreditar tu identidad y te comunicaremos el resultado por el medio que indiques. Si existe una obligación de conservar parte de la información, te explicaremos su alcance.</p>
         </article>
         <article>
